@@ -1,1 +1,1 @@
-Welcome to the TeleArritmia-App wiki!
+In this project, the BiTalino device was used to record the electrocardiogram (ECG) and the electrodermal activity (EDA), which allow measuring the heart rate, respiratory rate and skin electrodermal responses, and thereby evaluating the level of arrhythmia of the person.
